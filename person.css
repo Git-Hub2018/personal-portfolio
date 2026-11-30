@@ -1,0 +1,755 @@
+/* ========== GLOBAL STYLES & VARIABLES ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, system-ui, sans-serif;
+  background: #f5f7fb;
+  color: #1e293b;
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* NAVIGATION  */
+nav {
+  background: #0f172a;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.9rem 2.5rem;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #facc15;
+  text-decoration: none;
+  letter-spacing: -0.3px;
+  transition: color 0.3s;
+}
+.logo:hover {
+  color: #ffffff;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  gap: 2rem;
+  align-items: center;
+}
+
+/* Navigation hover colors */
+.nav-links li a {
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 0.4rem 0.2rem;
+  transition: all 0.25s ease;
+  border-bottom: 2px solid transparent;
+  color: #cbd5e1;
+}
+
+/* Home hover */
+.nav-links li:nth-child(1) a:hover {
+  color: #facc15;
+  border-bottom-color: #facc15;
+}
+
+/* About hover */
+.nav-links li:nth-child(2) a:hover {
+  color: #60a5fa;
+  border-bottom-color: #60a5fa;
+}
+/* Portfolio hover */
+.nav-links li:nth-child(3) a:hover {
+  color: #f472b6;
+  border-bottom-color: #f472b6;
+}
+/* Resume hover */
+.nav-links li:nth-child(4) a:hover {
+  color: #34d399;
+  border-bottom-color: #34d399;
+}
+
+/* Contact hover */
+.nav-links li:nth-child(5) a:hover {
+  color: #fb923c;
+  border-bottom-color: #fb923c;
+}
+/* Time hover */
+.nav-links li:nth-child(6) a:hover {
+  color: #c084fc;
+  border-bottom-color: #c084fc;
+}
+
+/* Sections */
+section {
+  background-color:;
+  padding: 3rem 2rem;
+  max-width: 1300px;
+  margin: 0 auto;
+  width: 90%;
+}
+
+.hero {
+  text-align: center;
+
+  border-radius: 2rem;
+  margin-top: 1.8rem;
+  padding: 2.8rem 2rem;
+}
+.hero img {
+  background: rgb(0, 166, 255);
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #0f172a;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  margin-bottom: 1.5rem;
+}
+.hero p:hover {
+  color: skyblue;
+}
+/* ---- 1. Fade-in & Slide up ---- */
+
+img[alt="Derara Teshome"] {
+  animation: softPulse 3s infinite ease-in-out;
+
+  border-radius: 10px, x(50%), y(50%);
+}
+
+@keyframes softPulse {
+  0%,
+  100% {
+    transform: scale(1.2);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  }
+  50% {
+    transform: scale(1.03);
+    box-shadow: 0 8px 25px rgba(26, 115, 232, 0.3);
+  }
+}
+.marquee {
+  width: 100%;
+  overflow: hidden;
+  background: #2c3e50;
+  color: #facc15;
+}
+
+.marquee h1 {
+  display: inline-block;
+  white-space: nowrap;
+  padding-left: 100%;
+
+  animation: marquee-animation 10s linear infinite;
+}
+
+@keyframes marquee-animation {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.marquee:hover {
+  color: green;
+}
+/*--about Sections-- */
+.abou {
+  background: bisque;
+}
+.abou p {
+  text-align: center;
+  font-size: large, bold;
+}
+.abou p:hover {
+  color: #10b981;
+}
+
+h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 1.8rem;
+
+  padding-left: 1.2rem;
+  color: #0f172a;
+}
+
+.about-box,
+.edu-box {
+  background: white;
+  border-radius: 1.5rem;
+  padding: 1.8rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.04);
+}
+.about-box p,
+.edu-box p {
+  text-align: left;
+}
+.about-box:hover,
+.edu-box:hover {
+  transform: translateY(-5px);
+  color: blueviolet;
+}
+/*---Portfolio Section---*/
+.portfo,
+.skills {
+  background: orangered;
+  margin: auto;
+}
+.portfo p {
+  text-align: center;
+}
+.portfo p:hover {
+  color: green;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.card {
+  background: white;
+  border-radius: 1.8rem;
+  padding: 1.5rem;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s;
+  text-align: left;
+}
+.card p {
+  text-align: left;
+}
+.card:hover {
+  transform: translateY(5px);
+  color: yellowgreen;
+}
+/* --- EXPERIENCE & LINKS SIDE-BY-SIDE LAYOUT --- */
+
+.experience-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+
+  margin: 20px 0;
+}
+
+/* (flex ratio) */
+.experience-container .card {
+  flex: 2;
+  min-width: 300px;
+  margin: 0;
+}
+
+.experience-container .link {
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  text-align: left;
+}
+
+.pdf-viewer a {
+  display: block;
+  padding: 10px 15px;
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+/* for courser moviment*/
+.pdf-viewer a:hover {
+  background-color: #2563eb;
+  color: #ffffff;
+  transform: translateX(5px);
+}
+.skills-icons {
+  display: flex;
+  gap: 2rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+.skill-icon img {
+  width: 50px;
+  height: 50px;
+}
+
+.it-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 1rem;
+  overflow: hidden;
+  margin: auto;
+  transition: transform 0.2s;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.05);
+}
+.skills {
+  padding: 3rem 2rem;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.table_box {
+  background: white;
+  border-radius: 24px;
+  overflow-x: auto;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  padding: 0.5rem;
+}
+
+.it-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  min-width: 500px;
+}
+
+.it-table th {
+  background-color: black;
+  color: goldenrod;
+  border: 1px solid rgb(31, 90, 49);
+  padding: 1.2rem 1rem;
+  text-align: left;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.it-table td {
+  border: 1px solid rgb(31, 90, 49);
+  padding: 1rem;
+  border-bottom: 1px solid #e2e8f0;
+  color: #1e293b;
+  vertical-align: middle;
+}
+
+.it-table tbody tr:hover {
+  background: #fef9e6;
+  transition: 0.2s;
+}
+
+.it-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Level badges inside table */
+.it-table td:nth-child(3) {
+  font-weight: 600;
+}
+
+.it-table td:nth-child(3):contains("Intermediate") {
+  color: #2c7da0;
+}
+
+/* --- GRAPHICAL SKILLS SECTION --- */
+.skills-section {
+  font-family: "Segoe UI", Arial, sans-serif;
+
+  margin: auto;
+  padding: 20px;
+  background-color: orangered;
+}
+
+.skills-section h2 {
+  text-align: center;
+  color: #1e293b;
+  margin-bottom: 40px;
+  font-size: 2rem;
+}
+
+/* Flexible grid layout for skill cards */
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+/* Card item container */
+/* Forces dynamic wrapping on mobile screens */
+.skill-card {
+  background: #ffffff;
+  flex: 1;
+  min-width: 280px;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease;
+}
+/* Interactive lifting effect on mouse hover */
+.skill-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Header inside the skill card */
+.skill-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.skill-info h3 {
+  margin: 0;
+  color: #334155;
+  font-size: 1.2rem;
+}
+
+.percentage {
+  font-weight: bold;
+  color: #2563eb;
+  font-size: 1.1rem;
+}
+
+.tools {
+  color: #64748b;
+  font-size: 0.95rem;
+  margin: 0 0 15px 0;
+}
+
+/* --- THE GRAPH PROGRESS BAR CONTAINER --- */
+.progress-bar {
+  background-color: #e2e8f0;
+  height: 10px;
+  border-radius: 5px;
+  width: 100%;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+/* Base style for the rising fill indicator */
+.progress-fill {
+  height: 100%;
+  border-radius: 5px;
+  animation: loadGraph 1.5s ease-out forwards;
+  width: 0%; /* Initial state for animation */
+}
+
+/* Color codes & Assigned Graph Heights/Percentages */
+.frontend {
+  background-color: #2563eb;
+  --target-width: 80%;
+}
+.backend {
+  background-color: #10b981;
+  --target-width: 60%;
+}
+.tools-tech {
+  background-color: #f59e0b;
+  --target-width: 80%;
+}
+.networking {
+  background-color: #8b5cf6;
+  --target-width: 85%;
+}
+.os {
+  background-color: #06b6d4;
+  --target-width: 80%;
+}
+
+/* Secondary descriptive row inside the card */
+.skill-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: #64748b;
+  border-top: 1px solid #f1f5f9;
+  padding-top: 10px;
+  margin-top: auto; /* Pushes meta row neatly to the bottom */
+}
+
+/* Keyframes for the fluid loading motion graph effect */
+@keyframes loadGraph {
+  to {
+    width: var(--target-width);
+  }
+}
+
+/*---resume sectio---*/
+.resum {
+  background: deepskyblue;
+}
+.resum,
+.card p {
+  text-align: left;
+}
+.resum p {
+  text-align: center;
+}
+.resum p:hover {
+  color: blueviolet;
+}
+
+.pdf-viewer a {
+  display: inline-flex;
+  margin-top: 0.8rem;
+  background: burlywood;
+  color: rgb(0, 106, 255);
+  padding: 0.3rem 1rem;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+.pdf-viewer a:hover {
+  color: #34d399;
+}
+/* --- MEDIA SECTION CENTER STYLING --- */
+.media {
+  background-color: bisque;
+}
+
+.media-continer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 10%;
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+  gap: 20px;
+}
+
+.media-box {
+  width: 68%;
+  max-width: 75%;
+
+  display: flex;
+  justify-content: center;
+  background-color: rgb(0, 102, 255);
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* media header (Video & Audio headings) akka center ta'an */
+.media h2.video,
+.media h3.audio {
+  text-align: center;
+  color: #2c3e50;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-family: sans-serif;
+}
+
+.responsive-media {
+  width: 100%;
+  border-radius: 6px;
+  outline: none;
+}
+
+/*-- FOOTER-- */
+footer {
+  background: #0f172a;
+  color: #e2e8f0;
+  text-align: center;
+  padding: 1rem 1rem;
+  margin-top: auto;
+}
+.social-links a {
+  color: #cbd5e1;
+  margin: 0 1rem;
+  font-size: 1.2rem;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.social-links a:hover {
+  color: #facc15;
+}
+/* --- GLOBAL SECTION LAYOUT --- */
+.contact-section {
+  font-family: Arial, sans-serif;
+  padding: 40px 20px;
+  background-color: #f8fafc;
+}
+
+.contact-section h1 {
+  text-align: center;
+  color: goldenrod;
+  margin-bottom: 35px;
+  background: #2563eb;
+}
+.contact-section h1:hover {
+  color: #34d399;
+}
+
+/* Flex Container to split Left and Right columns */
+.contact-container {
+  display: flex;
+  flex-wrap: wrap; /* Auto-stacks vertically on mobile screens */
+  gap: 40px;
+  max-width: 950px;
+  margin: 0 auto;
+  align-items: flex-start;
+}
+
+/* --- LEFT COLUMN: CONTACT INFO --- */
+.contact-info {
+  flex: 1;
+  min-width: 280px;
+  padding: 10px;
+}
+
+.contact-info h2 {
+  color: #334155;
+  font-size: 1.5rem;
+  margin-top: 0;
+  margin-bottom: 20px;
+  background-color: #60a5fa;
+}
+.contact-info h2:hover {
+  color: goldenrod;
+}
+
+.info-item {
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+.info-item strong {
+  color: #2563eb;
+  display: inline-block;
+  width: 80px;
+}
+
+.info-item p {
+  display: inline;
+  color: #60a5fa;
+  margin: 0;
+}
+
+.social-links {
+  margin-top: 25px;
+  padding-top: 15px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.social-links h3 {
+  font-size: 1.1rem;
+  color: #334155;
+  margin: 0 0 10px 0;
+}
+
+.social-link {
+  color: #64748b;
+  text-decoration: none;
+  margin-right: 20px;
+  font-weight: bold;
+  transition: color 0.2s;
+}
+
+.social-link:hover {
+  color: #2563eb;
+}
+
+/* --- RIGHT COLUMN: COMPACT CONTACT FORM --- */
+.contact-form {
+  flex: 1;
+  min-width: 280px;
+}
+
+.contact-form h2 {
+  color: #334155;
+  font-size: 1.5rem;
+  margin-top: 0;
+  margin-bottom: 20px;
+  background-color: #60a5fa;
+}
+.contact-form h2:hover {
+  color: goldenrod;
+}
+
+.contact-form:hover {
+  color: #c084fc;
+}
+.form-card {
+  background: rgb(245, 236, 220);
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+}
+
+.form-card label {
+  font-weight: bold;
+  margin: 12px 0 4px 0;
+  font-size: 0.9rem;
+  color: #334155;
+}
+/* Cleans top label spacing */
+.form-card label:first-of-type {
+  margin-top: 0;
+}
+
+.form-card input[type="text"],
+.form-card input[type="email"],
+.form-card input[type="password"] {
+  padding: 10px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.form-card input:focus {
+  border-color: #2563eb;
+}
+
+/* JS Placeholder Text Spacers */
+.error-message,
+#emailError {
+  color: #dc2626;
+  font-size: 0.85rem;
+  margin-top: 3px;
+  min-height: 15px;
+}
+
+/* Interactive Submit Button */
+.form-card input[type="submit"] {
+  background-color: #2563eb;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: background-color 0.2s;
+}
+
+.form-card input[type="submit"]:hover {
+  background-color: #1d4ed8;
+}
+
+#formSuccess {
+  color: #16a34a;
+  text-align: center;
+  margin-top: 0.8rem;
+  font-weight: 600;
+}

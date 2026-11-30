@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="om">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes"
+    />
+    <title>Derara Teshome | Personal Website</title>
+    <!-- CSS  -->
+
+    <link rel="stylesheet" type="text/css" href="person.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav>
+      <a href="#" class="logo">Derara Teshome</a>
+      <ul class="nav-links">
+        <li><a href="homeperson.html">Home</a></li>
+        <li><a href="aboutperson.html">About</a></li>
+        <li><a href="Portfolioperson.html">Portfolio</a></li>
+        <li><a href="Resumeperson.html">Resume</a></li>
+        <li><a href="contactperson.html">Contact</a></li>
+        <li>
+          <a href="#time" id="timeLink"><time>Time</time></a>
+        </li>
+      </ul>
+    </nav>
+    <!-- Resume / Certificates -->
+    <section id="Resume" class="resum">
+      <h2>Resume</h2>
+
+      <p>
+        This is resume page and you can save and download to get all of my
+        website contents from here!
+      </p>
+      <div class="grid">
+        <div class="card">
+          <h4>Career Advancement</h4>
+          <p>Udacity Certificate</p>
+          <iframe
+            src="microsoft.pdf/Advance%20Your%20Career%20_%20Udacity.pdf"
+            width="100%"
+            height="150"
+          >
+          </iframe>
+          <a
+            href="microsoft.pdf/Advance%20Your%20Career%20_%20Udacity.pdf"
+            class="cert-link"
+            download="Derara_Teshome_CV.pdf"
+          >
+            <i>View PDF/save</i></a
+          >
+        </div>
+        <div class="card">
+          <h4>AI Fundamentals</h4>
+          <p>Udacity/Microsoft</p>
+          <iframe
+            src="microsoft.pdf/artefecial%20Advance%20Your%20Career%20_%20Udacity.pdf"
+            width="100%"
+            height="150"
+          >
+          </iframe>
+          <a
+            href="microsoft.pdf/artefecial%20Advance%20Your%20Career%20_%20Udacity.pdf"
+            download="Derara_Teshome_CV.pdf"
+          >
+            <i>View PDF/save</i></a
+          >
+        </div>
+        <div class="card">
+          <h4>Android Developer Fundamentals</h4>
+          <p>Udacity/Microsoft</p>
+          <iframe src="microsoft.pdf/certificate.pdf" width="100%" height="150">
+          </iframe
+          ><a
+            href="microsoft.pdf/certificate.pdf"
+            download="Derara_Teshome_CV.pdf"
+            ><i>View PDF/save</i></a
+          >
+        </div>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <h3>exprience</h3>
+          <p>
+            Experienced in web development using HTML, CSS, and JavaScript. Able
+            to create responsive and user-friendly websites with good
+            problem-solving and teamwork skills. Tools & Software: Sublime Text,
+            XAMPP, Laragon, Git/GitHub, Netlify Hardware: PC Assembly, Hardware
+            Troubleshooting, Cabling (RG-59/Digital).
+          </p>
+
+          <div class="pdf-viewer">
+            <a
+              href="microsoft.pdf/cv & resume.pdf"
+              download="Derara_Teshome_CV.pdf"
+              ><i>view/save</i></a
+            >
+          </div>
+        </div>
+        <div class="card">
+          <h3>Computer Organization</h3>
+          <p>
+            In computer architecture, the Memory Hierarchy is a structured
+            organization of various computer storage systems based on their
+            response time, cost per bit, and total capacity. Because high-speed
+            memory is expensive and limited, a computer uses a layered approach
+            to balance extreme speed with large storage capabilities.
+          </p>
+          <small>Tooi: cache,RAM,ROM,Magnetic Tape</small>
+          <div class="pdf-viewer">
+            <a href="image/download.png"><i>view/save</i></a>
+          </div>
+          <div class="pdf-viewer">
+            <a href="image/OIP.png"><i>view/save</i></a>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Data algorithm</h3>
+
+          <p>
+            Sorting & Searching: Practical implementation of classic sorting
+            mechanisms—such as Insertion Sort and Selection Sort—to organize
+            datasets dynamically. Problem Solving: Analyzing structural
+            efficiency to write clean, optimized code that executes rapidly
+            under high-volume data loads.
+          </p>
+          <small>Tools:SQL query server </small>
+          <div class="pdf-viewer">
+            <a href="image/Screenshot_21-5-2026_11113_.jpeg"
+              ><i>view/save</i></a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="social-links">
+      <section id="contact">
+        <div>
+          <a href="https://github.com" target="_blank">
+            <i class="fa-brands fa-github"></i>
+            <span> GitHub</span></a
+          >
+          <a href="https://www.linkedin.com/" target="_blank">
+            <i class="fa-brands fa-linkedin"></i>
+            <span> LinkedIn</span></a
+          >
+          <a href="mailto:teshomederara320@gmail.com">
+            <i class="fa-solid fa-envelope"></i>
+            <span> Email</span></a
+          >
+          <a href="https://t.me/Derara24" target="_blank">
+            <i class="fa-brands fa-telegram"></i>
+            <span> Telegram</span></a
+          >
+        </div>
+        <div
+          id="timeDisplay"
+          style="
+            margin-top: 1.2rem;
+            font-weight: 600;
+            background: #0f172a;
+            color: #facc15;
+            display: inline-block;
+            padding: 0.4rem 1.8rem;
+            border-radius: 2rem;
+          "
+        ></div>
+
+        <p>&copy; 2026 - Derara Teshome | Madda Walabu University</p>
+      </section>
+      <!-- JavaScript real-time validation + time display (form & time only) -->
+      <script>
+        (function () {
+          "use strict";
+
+          // ---------- REAL-TIME CLOCK (top page time display) ----------
+          function updateDateTime() {
+            const now = new Date();
+            const dateStr = now.toDateString();
+            const timeStr = now.toLocaleTimeString("en-US", { hour12: true });
+            const displayElement = document.getElementById("timeDisplay");
+            if (displayElement) {
+              displayElement.textContent = dateStr + " | " + timeStr;
+            }
+            // Update time link text as well
+            const timeLink = document.querySelector("#timeLink time");
+            if (timeLink) {
+              timeLink.textContent = timeStr;
+              timeLink.setAttribute("datetime", now.toISOString());
+            }
+          }
+          updateDateTime();
+          setInterval(updateDateTime, 1000);
+        })();
+      </script>
+      <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      />
+    </footer>
+  </body>
+</html>

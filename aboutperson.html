@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="om">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes"
+    />
+    <title>Derara Teshome | Personal Website</title>
+    <!-- CSS  -->
+
+    <link rel="stylesheet" type="text/css" href="person.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav>
+      <a href="#" class="logo">Derara Teshome</a>
+      <ul class="nav-links">
+        <li><a href="homeperson.html">Home</a></li>
+        <li><a href="aboutperson.html">About</a></li>
+        <li><a href="Portfolioperson.html">Portfolio</a></li>
+        <li><a href="Resumeperson.html">Resume</a></li>
+        <li><a href="contactperson.html">Contact</a></li>
+        <li>
+          <a href="#time" id="timeLink"><time>Time</time></a>
+        </li>
+      
+    </nav>
+    <!-- About Section -->
+    <section id="about" class="abou">
+      <h2>About Me</h2>
+      <p>
+        <b>This is about page and you can get all of my background andmy future goal contents from here!
+          </b>
+      </p>
+      <br>
+      <div class="grid">
+      <div class="card">
+        
+        <p>
+          My name is Derara Teshome. Passionate about technology solving
+          real-world problems.<br /><b>Background:</b> Currently second year IT
+          at Madda Walabu University. Coursework includes Web Development,
+          Networking, Data Structures, and Database Systems. I enjoy PHP,
+          JavaScript, and designing interfaces.
+        </p>
+      </div>
+      <div class="card">
+        <p>
+          <b>Biography</b><br />Dedicated IT student focusing on user-friendly
+          and efficient digital experiences, combining computer science with web
+          development.
+        </p>
+      </div>
+      <div class="card">
+        <p>
+          <strong>Education</strong><br /><strong
+            >Madda Walabu University</strong
+          ><br />BSc in Information Technology — Web Programming, OOP, Database
+          Systems, Network Design.
+        </p>
+      </div>
+      <div class="card">
+        <b>Hobbies</b><br />Reading historical books, exploring cultural values,
+        fictional novels, and meaningful social interactions to broaden
+        perspectives.
+      </div>
+      
+      <div class="card">
+        <p>
+          <strong>My future</strong><br /></strongAn> aspiring Full-Stack Web Developer and Computer 
+          Networking enthusiast with a solid foundation in building responsive user 
+          interfaces, database integration, and configuring secure network architectures.
+           Passionate about bridging the gap between clean software design and robust network infrastructure.
+        
+          
+          
+        </p>
+      </div>
+      
+        <div class="card">
+          <h3>Elementary</h3>
+          <p>
+
+             
+
+             I havae Completed Grades 0 to 5 (Early Childhood &
+             Primary Education) at Kerfe Adventist School 
+                Grades 6 and 7 at Cirratti Primary School and
+              I havaeCompleted Grade 8 and successfully passed 
+            the Ministry Examination at Katta Primary School.
+             </p>
+          
+        </div>
+        <div class="card">
+          <h3>High school</h3>
+          <p>I have comleted grade 9_10 at Adea Model secondary school my 
+            runk is1st and 2nd at this stage
+             and 11_12 at Saden Adea high school and this time is very chalenge 
+             incase of Enterance preparetion.</p>
+          
+          
+        </div>
+        <div class="card">
+          <h3>University</h3>
+          <p>I'm at Madda Walaabu University (2024 - Present):
+             B.Sc. in Information Technology. Focusing on Web Programming, 
+             Operating Systems, Computer Networking, and Database Management Systems.</p>
+          <small></small>
+          
+        </div>
+      </div>
+    </section>
+      <!-- Media Section -->
+
+    <section class="media">
+      <h2 class="video">Video</h2>
+      
+    <div class="media-continer">
+      
+
+       <div class="media-box">
+        
+        <video controls class="responsive-media">
+          <source
+            src="vedio/Blog Oromiyaa_Product highlights.mp4"
+            type="video/mp4"
+          />
+        </video>
+      </div>
+
+      <h3 class="audio">Audio</h3>
+      
+
+      <div class="media-box">
+        <audio controls class="responsive-media">
+          <source
+            src="audio/FAARUU_Barnootaa_Education_Songs(360p).mp3"
+            type="audio/mpeg"
+          />
+        </audio>
+      </div>
+
+      </div>
+    </section>
+     <!-- Footer -->
+    <footer class="social-links">
+      <section id="contact">
+        <div>
+          <a href="https://github.com" target="_blank">
+            <i class="fa-brands fa-github"></i>
+            <span> GitHub</span></a
+          >
+          <a href="https://www.linkedin.com/" target="_blank">
+            <i class="fa-brands fa-linkedin"></i>
+            <span> LinkedIn</span></a
+          >
+          <a href="mailto:teshomederara320@gmail.com">
+            <i class="fa-solid fa-envelope"></i>
+            <span> Email</span></a
+          >
+          <a href="https://t.me/Derara24" target="_blank">
+            <i class="fa-brands fa-telegram"></i>
+            <span> Telegram</span></a
+          >
+        </div>
+        <div
+          id="timeDisplay"
+          style="
+            margin-top: 1.2rem;
+            font-weight: 600;
+            background: #0f172a;
+            color: #facc15;
+            display: inline-block;
+            padding: 0.4rem 1.8rem;
+            border-radius: 2rem;
+          "
+        ></div>
+
+        <p>&copy; 2026 - Derara Teshome | Madda Walabu University</p>
+      </section>
+      <!-- JavaScript real-time validation + time display (form & time only) -->
+      <script>
+        (function () {
+          "use strict";
+
+          // ---------- REAL-TIME CLOCK (top page time display) ----------
+          function updateDateTime() {
+            const now = new Date();
+            const dateStr = now.toDateString();
+            const timeStr = now.toLocaleTimeString("en-US", { hour12: true });
+            const displayElement = document.getElementById("timeDisplay");
+            if (displayElement) {
+              displayElement.textContent = dateStr + " | " + timeStr;
+            }
+            // Update time link text as well
+            const timeLink = document.querySelector("#timeLink time");
+            if (timeLink) {
+              timeLink.textContent = timeStr;
+              timeLink.setAttribute("datetime", now.toISOString());
+            }
+          }
+          updateDateTime();
+          setInterval(updateDateTime, 1000);
+        })();
+        
+     </script>
+
+      <!-- Font Awesome for icons -->
+      <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      />
+    </footer>
+
+   
+  </body>
+</html>

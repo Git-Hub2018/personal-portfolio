@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="om">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes"
+    />
+    <title>Derara Teshome | Personal Website</title>
+    <!-- CSS  -->
+
+    <link rel="stylesheet" type="text/css" href="person.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav>
+      <a href="#" class="logo">Derara Teshome</a>
+      <ul class="nav-links">
+        <li><a href="homeperson.html">Home</a></li>
+        <li><a href="aboutperson.html">About</a></li>
+        <li><a href="Portfolioperson.html">Portfolio</a></li>
+        <li><a href="Resumeperson.html">Resume</a></li>
+        <li><a href="contactperson.html">Contact</a></li>
+        <li>
+          <a href="#time" id="timeLink"><time>Time</time></a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+      <img
+        src="image/Screenshot_20260427-212151 (1) (2).jpg"
+        alt="Derara Teshome"
+      />
+
+      <div class="marquee">
+        <h1>Welcome to My Website!</h1>
+      </div>
+      <br />
+      <p>
+        This is home page and you can get all of my website contents from here!
+      </p>
+
+      <br />
+      <div class="grid">
+        <div class="card">
+          <p>
+            <b>Welcome to my digital space!</b> I am a second-year Information
+            Technology student at Madda Walaabu University. I am deeply
+            passionate about crafting responsive, user-friendly web experiences
+            and configuring secure, scalable network architectures.
+          </p>
+        </div>
+        <div class="card">
+          <p>
+            <b>About </b>: I am currently pursuing my B.Sc. in Information
+            Technology at Madda Walaabu University. My passion lies at the
+            intersection of software development and system infrastructure. I
+            love solving structural problems, designing dynamic web
+            applications, and exploring how computers communicate globally
+          </p>
+        </div>
+
+        <div class="card">
+          <p>
+            <b>portfolio</b>: Project 1: Gola Oromiyaa (Tourism Platform)<br />
+            Project 2: Enterprise 4-Branch Network Topology Project 3: Dynamic
+            Registration Form
+          </p>
+        </div>
+
+        <div class="card">
+          <p>
+            <b> Resume </b>:Dedicated and detail-oriented Information Technology
+            student with hands-on experience building clean full-stack web
+            platforms and troubleshooting corporate network infrastructure
+            simulations.
+          </p>
+        </div>
+
+        <div class="card">
+          <p>
+            <b>Direct Contact Channels </b> : Email: [Insert Your Email Here]
+            Telegram Username: @Derara_Teshome Location: Bishoftu Town, Oromia,
+            Ethiopia linkedln ,face book and you can download my cv. I'will
+            accept you with hand shake!!
+          </p>
+        </div>
+
+        <div class="card">
+          <p>
+            <b>Technical Achievements & Skills</b>: Foundations: Networking
+            Academy training in Routing, Switching, and Network Essentials.
+            Logic & Problem Solving: Mastery of data sorting algorithm logic,
+            including Insertion and Selection Sort mechanisms. Hardware &
+            Deployment: Professional system assembly, troubleshooting physical
+            and digital cabling (including RG-59 coaxial/digital contexts) , and
+            virtual environment configuration.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <p>
+            <b>My Experience Resources</b>: Acquiring structured, theoretical,
+            and practical knowledge in foundational computer science and IT
+            courses, including Operating Systems, Web Programming, Computer
+            Networking, and Data Structures & Algorithms. Diving deep into
+            hands-on network architecture, mastering IP subnetting, and learning
+            routing and switching essentials through real-world simulation
+            concepts.
+          </p>
+        </div>
+        <div class="card">
+          <p>
+            <b>On computer Organization</b>: Hardware-Software Integration:
+            Strong understanding of how high-level software configurations, such
+            as JavaScript execution loops and web architecture, interface with
+            the underlying CPU execution cycle, memory management, and system
+            buses. Virtualized Environments: Experienced in allocating and
+            managing physical hardware resources (CPU cores, RAM, and virtual
+            storage) through the installation.
+          </p>
+        </div>
+
+        <div class="link">
+          <div class="pdf-viewer">
+            <a href="microsoft.pdf/Operating System  Handout.pdf"
+              ><i>OS module</i></a
+            >
+          </div>
+          <div class="pdf-viewer">
+            <a href="microsoft.pdf/DC Unit 4 (2) (1).pdf"><i>DC module</i></a>
+          </div>
+          <div class="pdf-viewer">
+            <a
+              href="microsoft.pdf/BSc_in_IT_Information_Technology_Test_Blueprint_Document_for_Exit (1).pdf"
+              ><i>IP module</i></a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="social-links">
+      <section id="contact">
+        <div>
+          <a href="https://github.com" target="_blank">
+            <i class="fa-brands fa-github"></i>
+            <span> GitHub</span></a
+          >
+          <a href="https://www.linkedin.com/" target="_blank">
+            <i class="fa-brands fa-linkedin"></i>
+            <span> LinkedIn</span></a
+          >
+          <a href="mailto:teshomederara320@gmail.com">
+            <i class="fa-solid fa-envelope"></i>
+            <span> Email</span></a
+          >
+          <a href="https://t.me/Derara24" target="_blank">
+            <i class="fa-brands fa-telegram"></i>
+            <span> Telegram</span></a
+          >
+        </div>
+        <div
+          id="timeDisplay"
+          style="
+            margin-top: 1.2rem;
+            font-weight: 600;
+            background: #0f172a;
+            color: #facc15;
+            display: inline-block;
+            padding: 0.4rem 1.8rem;
+            border-radius: 2rem;
+          "
+        ></div>
+
+        <p>&copy; 2026 - Derara Teshome | Madda Walabu University</p>
+      </section>
+      <!-- JavaScript real-time validation + time display (form & time only) -->
+      <script>
+        (function () {
+          "use strict";
+
+          // ---------- REAL-TIME CLOCK (top page time display) ----------
+          function updateDateTime() {
+            const now = new Date();
+            const dateStr = now.toDateString();
+            const timeStr = now.toLocaleTimeString("en-US", { hour12: true });
+            const displayElement = document.getElementById("timeDisplay");
+            if (displayElement) {
+              displayElement.textContent = dateStr + " | " + timeStr;
+            }
+            // Update time link text as well
+            const timeLink = document.querySelector("#timeLink time");
+            if (timeLink) {
+              timeLink.textContent = timeStr;
+              timeLink.setAttribute("datetime", now.toISOString());
+            }
+          }
+          updateDateTime();
+          setInterval(updateDateTime, 1000);
+        })();
+      </script>
+
+      <!-- Font Awesome for icons -->
+      <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      />
+    </footer>
+  </body>
+</html>

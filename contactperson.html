@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="om">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes"
+    />
+    <title>Derara Teshome | Personal Website</title>
+    <!-- CSS  -->
+
+    <link rel="stylesheet" type="text/css" href="person.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav>
+      <a href="#" class="logo">Derara Teshome</a>
+      <ul class="nav-links">
+        <li><a href="homeperson.html">Home</a></li>
+        <li><a href="aboutperson.html">About</a></li>
+        <li><a href="Portfolioperson.html">Portfolio</a></li>
+        <li><a href="Resumeperson.html">Resume</a></li>
+        <li><a href="contactperson.html">Contact</a></li>
+        <li>
+          <a href="#time" id="timeLink"><time>Time</time></a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Form with Real-Time Validation (JS only) -->
+
+    <section class="contact-section">
+      <h1>Contact Me</h1>
+
+      <div class="contact-container">
+        <div class="contact-info">
+          <h2>Contact Information</h2>
+          <div class="card">
+            <h3>Invitation Text:</h3>
+            <p>
+              Whether you want to discuss a website project, talk about network
+              architecture, collaborate on an academic task, or just say hello,
+              feel free to reach out. I look forward to connecting with you!
+            </p>
+            <small>thanks so mach fo your attention!!</small>
+          </div>
+          <br />
+          <div class="card">
+            <div class="info-item">
+              <strong>Email:</strong>
+              <p>
+                <a href="https://teshomederara320@gmail.com" target="_blank"
+                  >teshomederara320@gmail.com</a
+                >
+              </p>
+            </div>
+            <div class="info-item">
+              <strong>Phone:</strong>
+              <p>+251936666638</p>
+            </div>
+            <div class="info-item">
+              <strong>Telegram:</strong>
+              <p>
+                <a href="https://t.me/Derara24" target="_blank"
+                  >https://t.me/Derara24</a
+                >
+              </p>
+            </div>
+            <div class="info-item">
+              <strong>LinkeIn:</strong>
+              <p>
+                <a href="//www.linkedin.com/" target="_blank"
+                  >https://www.linkedin.com/</a
+                >
+              </p>
+            </div>
+            <div class="info-item">
+              <strong>Address:</strong>
+              <p>Bishoftu,Oromia, Ethiopia</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" name="myform" id="validationForm" novalidate>
+          <h2>Contact Form</h2>
+          <div class="card">
+            <div class="form-card">
+              <label for="fullname">Full Name:</label>
+              <input
+                type="text"
+                name="name"
+                id="fullname"
+                placeholder="Your Full Name"
+                autocomplete="off"
+              />
+              <div class="error-message" id="nameError"></div>
+
+              <label for="email">Email Address:</label>
+              <input type="email" id="email" placeholder="Enter Email" />
+              <div class="error-message" id="emailError"></div>
+
+              <label for="username">Username:</label>
+              <input
+                type="text"
+                name="username"
+                id="username"
+                placeholder="Username"
+                autocomplete="off"
+              />
+              <div class="error-message" id="usernameError"></div>
+
+              <label for="password">Password:</label>
+              <input
+                type="password"
+                name="password"
+                id="password"
+                placeholder="Min 6 characters"
+              />
+              <div class="error-message" id="passwordError"></div>
+
+              <input type="submit" value="Submit" />
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer & Contact -->
+    <footer class="social-links">
+      <section id="contact">
+        <div>
+          <a href="https://github.com" target="_blank">
+            <i class="fa-brands fa-github"></i>
+            <span> GitHub</span></a
+          >
+          <a href="https://www.linkedin.com/" target="_blank">
+            <i class="fa-brands fa-linkedin"></i>
+            <span> LinkedIn</span></a
+          >
+          <a href="mailto:teshomederara320@gmail.com">
+            <i class="fa-solid fa-envelope"></i>
+            <span> Email</span></a
+          >
+          <a href="https://t.me/Derara24" target="_blank">
+            <i class="fa-brands fa-telegram"></i>
+            <span> Telegram</span></a
+          >
+        </div>
+        <div
+          id="timeDisplay"
+          style="
+            margin-top: 1.2rem;
+            font-weight: 600;
+            background: #0f172a;
+            color: #facc15;
+            display: inline-block;
+            padding: 0.4rem 1.8rem;
+            border-radius: 2rem;
+          "
+        ></div>
+
+        <p>&copy; 2026 - Derara Teshome | Madda Walabu University</p>
+      </section>
+      <!-- JavaScript real-time validation + time display (form & time only) -->
+      <script>
+        (function () {
+          "use strict";
+          // ---------- REAL-TIME CLOCK (top page time display) ----------
+          function updateDateTime() {
+            const now = new Date();
+            const dateStr = now.toDateString();
+            const timeStr = now.toLocaleTimeString("en-US", { hour12: true });
+            const displayElement = document.getElementById("timeDisplay");
+            if (displayElement) {
+              displayElement.textContent = dateStr + " | " + timeStr;
+            }
+            // Update time link text as well
+            const timeLink = document.querySelector("#timeLink time");
+            if (timeLink) {
+              timeLink.textContent = timeStr;
+              timeLink.setAttribute("datetime", now.toISOString());
+            }
+          }
+          updateDateTime();
+          setInterval(updateDateTime, 1000);
+
+          //---validation form----
+          const form = document.getElementById("validationForm");
+
+          const fullnameInput = document.getElementById("fullname");
+          const usernameInput = document.getElementById("username");
+          const emailInput = document.getElementById("email");
+          const passwordInput = document.getElementById("password");
+
+          const nameError = document.getElementById("nameError");
+          const usernameError = document.getElementById("usernameError");
+          const emailError = document.getElementById("emailError");
+          const passwordError = document.getElementById("passwordError");
+
+          // ---------- FULL NAME ----------
+          function validateFullname(value) {
+            const regex = /^[A-Za-z(" ")\s]+$/;
+
+            if (value.trim() === "") return "Full name required";
+
+            if (!regex.test(value.trim()))
+              return "Only alphabets & space allowed";
+
+            if (value.trim().length < 8) return "Minimum 8 characters";
+
+            return "";
+          }
+
+          // ---------- EMAIL ----------
+          function validateEmail(value) {
+            const regex = /^[a-zA-Z0-9._@]+$/;
+
+            if (value.trim() === "") {
+              return "Email required";
+            }
+
+            if (value.includes(" ")) {
+              return "Space not allowed";
+            }
+
+            if (!regex.test(value)) {
+              return "Invalid characters";
+            }
+
+            if (!value.includes("@")) {
+              return "@ required";
+            }
+
+            if (!value.includes(".")) {
+              return ". required";
+            }
+
+            if (value.length < 10) {
+              return "Minimum 10 characters";
+            }
+
+            return "";
+          }
+
+          // ---------- USERNAME ----------
+          function validateUsername(value) {
+            const regex = /^[a-zA-Z0-9_@(" ")]+$/;
+
+            if (value.trim() === "") return "Username required";
+
+            if (!regex.test(value.trim())) return "Only letters, numbers, _";
+
+            if (value.trim().length < 4) return "Minimum 4 characters";
+
+            return "";
+          }
+
+          // ---------- PASSWORD ----------
+          function validatePassword(value) {
+            if (value.trim() === "") return "Password required";
+
+            if (value.length < 6) return "Minimum 6 characters";
+
+            return "";
+          }
+
+          // ---------- REAL TIME VALIDATION ----------
+          fullnameInput.addEventListener("input", () => {
+            nameError.textContent = validateFullname(fullnameInput.value);
+          });
+
+          usernameInput.addEventListener("input", () => {
+            usernameError.textContent = validateUsername(usernameInput.value);
+          });
+
+          emailInput.addEventListener("input", () => {
+            emailError.textContent = validateEmail(emailInput.value);
+          });
+
+          passwordInput.addEventListener("input", () => {
+            passwordError.textContent = validatePassword(passwordInput.value);
+          });
+
+          // ---------- FORM SUBMIT ----------
+          form.addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            const nameMsg = validateFullname(fullnameInput.value);
+            const userMsg = validateUsername(usernameInput.value);
+            const emailMsg = validateEmail(emailInput.value);
+            const passMsg = validatePassword(passwordInput.value);
+
+            nameError.textContent = nameMsg;
+            usernameError.textContent = userMsg;
+            emailError.textContent = emailMsg;
+            passwordError.textContent = passMsg;
+
+            if (!nameMsg && !userMsg && !emailMsg && !passMsg) {
+              alert("✅ Form Submitted Successfully");
+            }
+          });
+        })();
+      </script>
+
+      <!-- Font Awesome for icons -->
+      <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      />
+    </footer>
+  </body>
+</html>
